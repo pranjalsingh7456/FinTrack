@@ -19,6 +19,7 @@ from django.urls import path,include
 
 import dashboard
 from dashboard.views import home
+import transactions
 
 
 
@@ -26,5 +27,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     # path ('', include(dashboard.urls)),
      path('', home, name='home'),
+    path('transactions/', include('transactions.urls')),
+   
 ]
 
